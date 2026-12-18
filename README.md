@@ -68,7 +68,7 @@ Through this project, I gained practical experience in:
 
 Explore the Excel workbook containing the data cleaning and structural validation work:
 
-**[View Data Cleaning & Structural Validation – Excel](https://1drv.ms/x/c/8211301966A1EFC4/IQBrQIX_Ag_9Q6Fg2ggCSN7eAUY0tEFC50ssvWqRizbrB5A?e=oKfkVq)**
+**[View Data Cleaning & Structural Validation – Excel](https://1drv.ms/x/c/8211301966A1EFC4/IQBrQIX_Ag_9Q6Fg2ggCSN7eAbS1CxlA2sr4u8Cim_DRp7g?e=DcN9qM)**
 
 ## 👩‍💻 Project Information
 
